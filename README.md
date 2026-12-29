@@ -1,1 +1,1 @@
-
+﻿The Schneider Electric Yuva Yodha Challenge is a platform designed to encourage students to develop technical skills, improve problem-solving abilities, explore innovative ideas, and gain practical knowledge through technology-based challenges.
